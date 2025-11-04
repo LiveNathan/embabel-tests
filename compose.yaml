@@ -1,0 +1,13 @@
+services:
+  llama3.2:
+    image: ollama/ollama:latest
+    ports:
+      - "12434:12434"
+    environment:
+      - OLLAMA_MODELS=llama3.2
+  qwen3:
+    image: ollama/ollama:latest
+    ports:
+      - "12435:12434"
+    environment:
+      - OLLAMA_MODELS=qwen2.5
